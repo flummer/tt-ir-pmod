@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "kicad-tinytapeout-pmod-lib")(type "KiCad")(uri "${KIPRJMOD}/kicad-tinytapeout-pmod-lib.pretty")(options "")(descr ""))
+)
