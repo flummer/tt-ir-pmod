@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Tiny Tapepout IR PMOD")
-		(date "2025-10-11")
-		(rev "1.0")
+		(date "2025-10-12")
+		(rev "1.1")
 		(comment 1 "CC-BY-SA")
 		(comment 2 "designed by: @thomasflummer")
 	)
