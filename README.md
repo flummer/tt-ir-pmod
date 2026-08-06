@@ -6,6 +6,10 @@ This is a simple IR blaster PMOD, that is designed to work with the [TV-B-GONE](
 
 It is essentially 3 high powered 940nm IR LEDs driven with a few transistors and some capacitors to help keep the power rail stable. In addition, there are two signal LEDs hooked up in an active low configuration.
 
+In rev. 1.2 there are also current limiting resistors on the 3 IR LEDs. Use 15 ohm on each for a max of 100mA on each LED, 47 or 56 ohm instead to keep the overall current at a max of about 100mA (the PMOD standard doesn't like more than 100mA draw on a single PMOD, but the Tiny Tapeout demoboard can handle a little more in peaks)
+
+There is a jumper to select between ```OUT``` (pin 0) and ```OUT_N``` (pin 1). It is recommended to leave the jumper off until the project has been selected, and then use the ```OUT_N``` as the transistor combination assumes an activ low signal. This will also keep the IR LEDs off when the blast cycle is completed on the TV-B-Gone project.
+
 
 ## Designed in KiCad v9
 
