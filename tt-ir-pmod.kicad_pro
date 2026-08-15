@@ -251,7 +251,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.2"
+      "sch_revision": "1.3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -672,7 +672,7 @@
         "uuid": "54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
       }
     ],
-    "used_designators": "R5-7",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

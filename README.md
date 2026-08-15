@@ -6,9 +6,11 @@ This is a simple IR blaster PMOD, that is designed to work with the [TV-B-GONE](
 
 It is essentially 3 high powered 940nm IR LEDs driven with a few transistors and some capacitors to help keep the power rail stable. In addition, there are two signal LEDs hooked up in an active low configuration.
 
-In rev. 1.2 there are also current limiting resistors on the 3 IR LEDs. Use 15 ohm on each for a max of 100mA on each LED, 47 or 56 ohm instead to keep the overall current at a max of about 100mA (the PMOD standard doesn't like more than 100mA draw on a single PMOD, but the Tiny Tapeout demoboard can handle a little more in peaks)
+From rev. 1.2 there are also current limiting resistors on the 3 IR LEDs. Use 15 ohm on each for a max of 100mA on each LED, 47 or 56 ohm instead to keep the overall current at a max of about 100mA (the PMOD standard doesn't like more than 100mA draw on a single PMOD, but the Tiny Tapeout demoboard can handle a little more in peaks)
 
-There is a jumper to select between ```OUT``` (pin 0) and ```OUT_N``` (pin 1). It is recommended to leave the jumper off until the project has been selected, and then use the ```OUT_N``` as the transistor combination assumes an activ low signal. This will also keep the IR LEDs off when the blast cycle is completed on the TV-B-Gone project.
+In rev. 1.3, the control input is AC coupled and only a pulsed signal will result in the IR LEDs being driven. Chosing 0 (zero) ohm series resistors for the IR LEDs is an option for best blast performance, but the power usage might peak a little over what some dev board might like, though the Tiny Tapeout ETR demo board that comes with the TT SKY 25a chip seems to be OK with that and handles it OK.
+
+There is a jumper to select between ```OUT``` (pin 0) and ```OUT_N``` (pin 1). For normal operation use the ```OUT_N``` as the transistor combination assumes an activ low signal. From rev. 1.3 you don't need to disconnect, but this can be used to keep the IR LEDs off or by using the ```OUT``` option, inverted.
 
 
 ## Designed in KiCad v9

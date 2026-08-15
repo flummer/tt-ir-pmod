@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.1"
     },
-    "CreationDate": "2026-08-06T19:43:32+02:00"
+    "CreationDate": "2026-08-15T22:16:29+02:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "tt-ir-pmod",
       "GUID": "74742d69-722d-4706-9d6f-642e6b696361",
-      "Revision": "1.2"
+      "Revision": "1.3"
     },
     "Size": {
       "X": 36.0418,
@@ -27,7 +27,7 @@
       "PadToPad": 0.15,
       "PadToTrack": 0.15,
       "TrackToTrack": 0.15,
-      "MinLineWidth": 0.2,
+      "MinLineWidth": 0.15,
       "TrackToRegion": 0.2,
       "RegionToRegion": 0.2
     }
