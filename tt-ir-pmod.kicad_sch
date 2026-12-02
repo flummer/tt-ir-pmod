@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Tiny Tapepout IR PMOD")
-		(date "2026-08-15")
-		(rev "1.3")
+		(date "2026-12-02")
+		(rev "1.4")
 		(comment 1 "CC-BY-SA")
 		(comment 2 "designed by: @thomasflummer")
 	)
@@ -1917,8 +1917,158 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:Vdrive"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Vdrive"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Vdrive_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Vdrive_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
-	(text "R5, R6 and R7:\nCan be replaced with 0 ohm resistors\nfor a bit more transmit power, though\nthe PMOD might consume a little bit\nover the normal max of 100mA when\ntransmitting intensively.\n\nFor a very conservative option, 47\nor 56 ohm can be used and then the\nPMOD will surely stay under 100mA"
+	(text "Default to match curcuit,\nbut trace can be cut if\njumper needed"
+		(exclude_from_sim no)
+		(at 123.952 75.438 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "027138c7-7ecd-4f17-a5cb-c194745bfa5a")
+	)
+	(text "R5, R6 and R7:\nCan be replaced with 0 ohm resistors\nfor a bit more transmit power, though\nthe PMOD might consume a bit\nover the normal max of 100mA when\ntransmitting intensively.\n\nAverage consumption is usually below\n20mA, but peaks are quite a bit higher."
 		(exclude_from_sim no)
 		(at 233.172 47.752 0)
 		(effects
@@ -1928,6 +2078,12 @@
 			(justify left)
 		)
 		(uuid "5b2f00a9-d0bf-498c-bcf8-8c46f0a5f635")
+	)
+	(junction
+		(at 116.84 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3613e58c-6137-4a02-8636-9cb9f5dd07a3")
 	)
 	(junction
 		(at 187.96 88.9)
@@ -2031,6 +2187,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 102.87) (xy 58.42 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "220008ad-1757-4f34-a464-2c11c19bee6b")
+	)
+	(wire
+		(pts
 			(xy 78.74 157.48) (xy 83.82 157.48)
 		)
 		(stroke
@@ -2041,7 +2207,17 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 114.3) (xy 58.42 118.11)
+			(xy 123.19 76.2) (xy 116.84 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2301fd0b-f290-494d-9b6a-c6848fa5f403")
+	)
+	(wire
+		(pts
+			(xy 86.36 114.3) (xy 86.36 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2061,7 +2237,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 102.87) (xy 78.74 106.68)
+			(xy 106.68 102.87) (xy 106.68 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2091,7 +2267,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 102.87) (xy 58.42 106.68)
+			(xy 86.36 102.87) (xy 86.36 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2111,7 +2287,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 114.3) (xy 78.74 118.11)
+			(xy 106.68 114.3) (xy 106.68 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2148,6 +2324,16 @@
 			(type default)
 		)
 		(uuid "592f1caf-9b23-461b-990e-53f8b0d3b1c7")
+	)
+	(wire
+		(pts
+			(xy 123.19 68.58) (xy 123.19 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59bc999f-45d0-4dd3-8ad8-ec24a998f52d")
 	)
 	(wire
 		(pts
@@ -2211,6 +2397,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 110.49) (xy 63.5 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "881a142f-c882-48f7-abca-c0895a16204e")
+	)
+	(wire
+		(pts
 			(xy 46.99 105.41) (xy 50.8 105.41)
 		)
 		(stroke
@@ -2251,6 +2447,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 110.49) (xy 77.47 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf02c0d-5111-4501-ae4b-1e7c2fc8275a")
+	)
+	(wire
+		(pts
 			(xy 132.08 90.17) (xy 138.43 90.17)
 		)
 		(stroke
@@ -2281,7 +2487,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 72.39) (xy 116.84 90.17)
+			(xy 116.84 72.39) (xy 116.84 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2351,6 +2557,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 110.49) (xy 77.47 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf8ca834-10d7-48d0-b2d8-1aa9c38ff732")
+	)
+	(wire
+		(pts
 			(xy 168.91 96.52) (xy 168.91 97.79)
 		)
 		(stroke
@@ -2358,6 +2574,16 @@
 			(type default)
 		)
 		(uuid "d7e7d5bd-05c4-4c16-b783-10c35fd15749")
+	)
+	(wire
+		(pts
+			(xy 116.84 76.2) (xy 116.84 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9ab35f8-5ca6-4e8f-97bd-22e2aadc60b2")
 	)
 	(wire
 		(pts
@@ -2857,10 +3083,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "001877be-dc16-4511-94aa-b6c1c5491ec9")
 		(property "Reference" "JP1"
@@ -3024,7 +3250,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 58.42 110.49 0)
+		(at 86.36 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3035,7 +3261,7 @@
 		(fields_autoplaced yes)
 		(uuid "066173f5-b562-49cc-b268-315a416056d9")
 		(property "Reference" "C1"
-			(at 62.23 108.3309 0)
+			(at 90.17 108.3309 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3045,8 +3271,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF, 6.3V"
-			(at 62.23 110.8709 0)
+		(property "Value" "680uF, 6.3V"
+			(at 90.17 110.8709 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3057,7 +3283,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
-			(at 59.3852 114.3 0)
+			(at 87.3252 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3068,7 +3294,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 110.49 0)
+			(at 86.36 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3079,7 +3305,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 58.42 110.49 0)
+			(at 86.36 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3099,6 +3325,162 @@
 			(project "tt-ir-pmod"
 				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Vdrive")
+		(at 86.36 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a618acd-a06f-44fc-b5d2-0cfd757b3a85")
+		(property "Reference" "#PWR017"
+			(at 86.36 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Vdrive"
+			(at 86.36 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 86.36 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72cbe9c7-633d-4bc4-86ed-dde0759859b2")
+		)
+		(instances
+			(project "tt-ir-pmod"
+				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Vdrive")
+		(at 236.22 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c6092d5-1ea5-46eb-a36c-89a99c248c7e")
+		(property "Reference" "#PWR023"
+			(at 236.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Vdrive"
+			(at 236.22 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 236.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a89753c2-f805-471e-bd01-66b50412d1d9")
+		)
+		(instances
+			(project "tt-ir-pmod"
+				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -3693,7 +4075,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 78.74 110.49 0)
+		(at 106.68 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3704,7 +4086,7 @@
 		(fields_autoplaced yes)
 		(uuid "36f53eda-3d65-445d-9b17-562cd64cd341")
 		(property "Reference" "C2"
-			(at 82.55 109.2199 0)
+			(at 110.49 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3715,7 +4097,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 82.55 111.7599 0)
+			(at 110.49 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3726,7 +4108,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 79.7052 114.3 0)
+			(at 107.6452 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3737,7 +4119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 110.49 0)
+			(at 106.68 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3748,7 +4130,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 78.74 110.49 0)
+			(at 106.68 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3768,6 +4150,164 @@
 			(project "tt-ir-pmod"
 				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 67.31 110.49 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3cb3068d-5e31-40d5-be11-555162b940b2")
+		(property "Reference" "R9"
+			(at 67.31 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15R"
+			(at 67.31 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 67.31 108.712 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 67.31 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ea82cd8-36d8-4d4d-9fc4-4cac823afa8b")
+		)
+		(pin "2"
+			(uuid "ee07ed03-7aa1-4956-95b6-10a2de5ecb9c")
+		)
+		(instances
+			(project "tt-ir-pmod"
+				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Vdrive")
+		(at 217.17 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b81c289-ced6-4890-aa2c-21e6ccba2086")
+		(property "Reference" "#PWR022"
+			(at 217.17 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Vdrive"
+			(at 217.17 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 217.17 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b3bcafb-6630-4acb-a170-83d0e188d23b")
+		)
+		(instances
+			(project "tt-ir-pmod"
+				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -3936,84 +4476,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 168.91 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "536f5783-3bcd-4710-96c8-3e54a21cc122")
-		(property "Reference" "#PWR09"
-			(at 168.91 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 168.91 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 168.91 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bac26b3c-5106-4be6-939b-51e5d7b7c11d")
-		)
-		(instances
-			(project "tt-ir-pmod"
-				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 168.91 107.95 0)
 		(unit 1)
@@ -4092,8 +4554,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 156.21 77.47 0)
+		(lib_id "power:Vdrive")
+		(at 77.47 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4102,9 +4564,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5b827d21-2fb4-4c16-9816-952fbd0097cd")
-		(property "Reference" "#PWR016"
-			(at 156.21 81.28 0)
+		(uuid "57a360ca-c259-4935-a478-4118f3cf2256")
+		(property "Reference" "#PWR024"
+			(at 77.47 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4114,8 +4576,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 156.21 72.39 0)
+		(property "Value" "Vdrive"
+			(at 77.47 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4125,7 +4587,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 77.47 0)
+			(at 77.47 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4136,7 +4598,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 77.47 0)
+			(at 77.47 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4146,8 +4608,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 156.21 77.47 0)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 77.47 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4158,12 +4620,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a4a9b96d-2980-4dc0-a873-23df4cf198eb")
+			(uuid "6b5ca963-c9e7-47c8-840b-7eba7d01dbcf")
 		)
 		(instances
 			(project "tt-ir-pmod"
 				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
-					(reference "#PWR016")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -4447,84 +4909,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 217.17 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "77fe5697-4bd3-421d-9ca5-8d4c691bdbc6")
-		(property "Reference" "#PWR012"
-			(at 217.17 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 217.17 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 217.17 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 217.17 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "086f6940-90da-44be-8c38-dea46af43d3e")
-		)
-		(instances
-			(project "tt-ir-pmod"
-				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 196.85 76.2 0)
 		(unit 1)
@@ -4604,7 +4988,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 118.11 0)
+		(at 106.68 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4615,7 +4999,7 @@
 		(fields_autoplaced yes)
 		(uuid "802a5576-17d2-419b-a836-8c4bc35e586f")
 		(property "Reference" "#PWR04"
-			(at 78.74 124.46 0)
+			(at 106.68 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4626,7 +5010,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 123.19 0)
+			(at 106.68 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4636,7 +5020,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 118.11 0)
+			(at 106.68 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4647,7 +5031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 118.11 0)
+			(at 106.68 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4658,7 +5042,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 118.11 0)
+			(at 106.68 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,8 +5065,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 236.22 81.28 0)
+		(lib_id "power:Vdrive")
+		(at 168.91 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4691,9 +5075,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8f5106de-1bf7-4c92-924f-a0ea30bd57d7")
-		(property "Reference" "#PWR014"
-			(at 236.22 85.09 0)
+		(uuid "88c17ba4-bd26-43c7-aa18-5f4d79470509")
+		(property "Reference" "#PWR020"
+			(at 168.91 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4703,8 +5087,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 236.22 76.2 0)
+		(property "Value" "Vdrive"
+			(at 168.91 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4714,7 +5098,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 81.28 0)
+			(at 168.91 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4725,7 +5109,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 81.28 0)
+			(at 168.91 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4735,8 +5119,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 236.22 81.28 0)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 168.91 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4747,12 +5131,90 @@
 			)
 		)
 		(pin "1"
-			(uuid "e1f3d288-a1da-4917-8acf-2902e88fdac0")
+			(uuid "50cb0272-2cac-4774-b7f4-dc731582e725")
 		)
 		(instances
 			(project "tt-ir-pmod"
 				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
-					(reference "#PWR014")
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Vdrive")
+		(at 196.85 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "88d93966-f865-408c-b25e-b9eac6e3b103")
+		(property "Reference" "#PWR021"
+			(at 196.85 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Vdrive"
+			(at 196.85 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 196.85 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a99faecc-a3d5-4880-b5de-940733c10b1b")
+		)
+		(instances
+			(project "tt-ir-pmod"
+				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -4847,8 +5309,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 58.42 118.11 0)
+		(lib_id "power:Vdrive")
+		(at 156.21 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4857,9 +5319,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "97809f83-c636-46a6-bef9-62280adb8261")
-		(property "Reference" "#PWR03"
-			(at 58.42 124.46 0)
+		(uuid "9575ea18-4259-4be6-8e1a-d1b1feb469b5")
+		(property "Reference" "#PWR019"
+			(at 156.21 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4869,8 +5331,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 58.42 123.19 0)
+		(property "Value" "Vdrive"
+			(at 156.21 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4880,7 +5342,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 118.11 0)
+			(at 156.21 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4891,7 +5353,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 118.11 0)
+			(at 156.21 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 156.21 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0c771d4-a3a6-4807-8f73-80a7569220b8")
+		)
+		(instances
+			(project "tt-ir-pmod"
+				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "97809f83-c636-46a6-bef9-62280adb8261")
+		(property "Reference" "#PWR03"
+			(at 86.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 86.36 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4902,7 +5442,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 118.11 0)
+			(at 86.36 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4919,84 +5459,6 @@
 			(project "tt-ir-pmod"
 				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
 					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 196.85 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "af37ddaf-265e-4b7b-bd50-7c6d9cddbc0a")
-		(property "Reference" "#PWR010"
-			(at 196.85 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 196.85 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 196.85 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 196.85 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "223fb561-fe9f-454f-b006-38e7b07e9dbd")
-		)
-		(instances
-			(project "tt-ir-pmod"
-				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
-					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -5164,7 +5626,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 78.74 102.87 0)
+		(at 58.42 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5173,9 +5635,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cc054940-6014-4971-983b-f7d102029acc")
-		(property "Reference" "#PWR06"
-			(at 78.74 106.68 0)
+		(uuid "c648e756-cc96-4b3a-9184-9ce2ddd0a063")
+		(property "Reference" "#PWR09"
+			(at 58.42 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5186,7 +5648,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 78.74 97.79 0)
+			(at 58.42 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5196,7 +5658,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 102.87 0)
+			(at 58.42 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5207,7 +5669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 102.87 0)
+			(at 58.42 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5218,7 +5680,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 78.74 102.87 0)
+			(at 58.42 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5229,12 +5691,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "69bb5fe0-1f8e-47d7-84da-3c782c1f9e6d")
+			(uuid "9f495053-a86d-44ce-9a10-9db4cc6a5acb")
 		)
 		(instances
 			(project "tt-ir-pmod"
 				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
-					(reference "#PWR06")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5425,8 +5887,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 58.42 102.87 0)
+		(lib_id "power:Vdrive")
+		(at 106.68 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5435,9 +5897,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d8b19c33-1839-442b-a8ff-5fcc9656bdb5")
-		(property "Reference" "#PWR07"
-			(at 58.42 106.68 0)
+		(uuid "d53a3ea4-8977-447a-b36a-1e29f2bc69c0")
+		(property "Reference" "#PWR018"
+			(at 106.68 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5447,8 +5909,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 58.42 97.79 0)
+		(property "Value" "Vdrive"
+			(at 106.68 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5458,7 +5920,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 102.87 0)
+			(at 106.68 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5469,7 +5931,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 102.87 0)
+			(at 106.68 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5479,8 +5941,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 58.42 102.87 0)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 106.68 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5491,12 +5953,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2b8f7b23-9dfb-4f63-bc13-5cefe2e64398")
+			(uuid "c6d02cf1-b46b-49c0-ad75-f300cf11c285")
 		)
 		(instances
 			(project "tt-ir-pmod"
 				(path "/54d3ee7d-a1ba-4dc0-85ed-ebd49e294d79"
-					(reference "#PWR07")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
