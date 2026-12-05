@@ -16,6 +16,8 @@ _autosave-*
 fp-info-cache
 *-backups
 *.kicad_prl
+.history
+*.lck
 
 # Autorouter files (exported from Pcbnew)
 *.dsn
